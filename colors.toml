@@ -1,0 +1,33 @@
+# OsmSec — Omarchy theme built with Radix UI Dark Colors
+# Base: Radix grayDark (1–12), Accents: Radix amberDark / redDark / orangeDark / greenDark / cyanDark / blueDark / purpleDark
+mode = "dark"
+
+accent = "#ffc53d"            # amberDark.amber9 (echoes OsmSec Star color)
+selection = "#2a2a2a"         # grayDark.gray4
+muted = "#606060"             # grayDark.gray8
+
+background = "#111111"        # grayDark.gray1
+dark_background = "#111111"   # grayDark.gray1
+darker_background = "#111111" # grayDark.gray1
+lighter_background = "#191919" # grayDark.gray2
+
+foreground = "#eeeeee"        # grayDark.gray12
+dark_foreground = "#6e6e6e"   # grayDark.gray9
+light_foreground = "#b4b4b4"  # grayDark.gray11
+bright_foreground = "#eeeeee" # grayDark.gray12
+
+red = "#e5484d"               # redDark.red9
+yellow = "#ffc53d"            # amberDark.amber9
+orange = "#f76b15"            # orangeDark.orange9
+green = "#30a46c"             # greenDark.green9
+cyan = "#00a2c7"              # cyanDark.cyan9
+blue = "#0090ff"              # blueDark.blue9
+magenta = "#8e4ec6"           # purpleDark.purple9
+brown = "#ab6400"             # amber11
+
+bright_red = "#ff6369"        # redDark.red11
+bright_yellow = "#f1a10d"     # amberDark.amber11
+bright_green = "#4cc38a"      # greenDark.green11
+bright_cyan = "#00c2d7"       # cyanDark.cyan11
+bright_blue = "#70b8ff"       # blueDark.blue11
+bright_magenta = "#d29dff"    # purpleDark.purple11
