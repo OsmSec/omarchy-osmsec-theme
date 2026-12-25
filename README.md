@@ -2,7 +2,13 @@
 
 A dark monochrome theme for [Omarchy](https://omarchy.org/themes/), built on [Radix UI](https://www.radix-ui.com/colors) dark scales and paired with five 4K ouroboros wallpapers.
 
-![OsmSec theme preview](preview.png)
+![OsmSec on Omarchy: btop, a neofetch terminal, and Neovim editing colors.toml](preview.png)
+
+## Screenshots
+
+Real captures of the theme running on Omarchy, with the theme's ouroboros wallpaper behind the desktop:
+
+![The Omarchy menu open over the OsmSec desktop](screenshots/omarchy-menu.png)
 
 ## Install
 
