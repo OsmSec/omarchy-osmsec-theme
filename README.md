@@ -13,8 +13,8 @@ Real captures of the theme running on Omarchy, with the theme's ouroboros wallpa
 ## Install
 
 ```bash
-omarchy theme install https://github.com/OsmSec/Omarchy-Theme.git
-omarchy theme set OsmSec
+omarchy theme install https://github.com/OsmSec/omarchy-osmsec-theme.git
+omarchy theme set osmsec
 ```
 
 If you already cloned or installed it earlier, pull updates with:
